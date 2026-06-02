@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TNO | PvE Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="npcModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal()">&times;</span>
+            <img id="modalImg" src="" alt="NPC Large View">
+            <h1 id="modalName"></h1>
+            <p id="modalLevel"></p>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <img src="ffffs.png" class="logo" alt="Main Logo">
+            
+            <div id="sectorButtons">
+                </div>
+
+            <div class="header-right">
+                <target="_blank" class="ash-link">
+                    <img src="sha3.png" alt="SHA3 Trade Site">
+                    <span>TRADE MAP</span>
+                </a>
+            </div>
+        </header>
+
+        <div class="content">
+            <canvas id="pveMap" width="800" height="500"></canvas>
+            
+            <aside id="intelPanel">
+                <div id="intelContent">
+                    <p>Select a sector to scan for hostiles.</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
